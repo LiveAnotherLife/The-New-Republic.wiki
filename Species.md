@@ -1,19 +1,19 @@
-1. List:
-1. 1. Human 
-1. 2. Twi'lek 
-1. 3. Zabrak 
-1. 4. Kel'Dor 
-1. 5. Nautolan 
-1. 6. Gran 
-1. 7. Cerean 
-1. 8. Rodian 
-1. 9. Togruta 
-1. 10. Chiss
-1. 11. Duros
-1. 12. Mirialan
-1. 13. Bith
-1. 14. Botan
-1. 15. Cathar
-1. 16. Sullustian
-1. 17. Weequay
-1. 18. Rattataki
+List:
+1. Human 
+1. Twi'lek 
+1. Zabrak 
+1. Kel'Dor 
+1. Nautolan 
+1. Gran 
+1. Cerean 
+1. Rodian 
+1. Togruta 
+1. Chiss
+1. Duros
+1. Mirialan
+1. Bith
+1. Botan
+1. Cathar
+1. Sullustian
+1. Weequay
+1. Rattataki
